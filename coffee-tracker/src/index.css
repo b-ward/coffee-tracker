@@ -1,0 +1,121 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+.leaflet-tooltip {
+  background: rgba(0,0,0,0.8);
+  color: #fff;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-weight: 600;
+}
+
+/* Airbnb-style price bubble used by L.divIcon */
+.custom-price-icon {
+  /* remove Leaflet's default icon styling so our html controls look consistent */
+  background: transparent;
+  border: none;
+}
+.price-marker {
+  display: inline-block;
+  background: #fff;
+  color: #111;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 20px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.18);
+  font-size: 14px;
+  line-height: 1;
+  white-space: nowrap;
+  transform: translateY(-6px);
+  position: relative;
+}
+/* small downward pointer */
+.price-marker::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -8px;
+  width: 14px;
+  height: 14px;
+  background: #fff;
+  transform-origin: center;
+  transform: translateX(-50%) rotate(45deg);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.18);
+  border-radius: 2px;
+}
+
+/* subtle map contrast tweak if desired (optional) */
+/* .leaflet-container img { filter: contrast(0.98) saturate(0.95); } */
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
